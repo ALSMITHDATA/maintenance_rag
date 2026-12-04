@@ -1,0 +1,12 @@
+# Source PDFs (third-party copyright): keep local
+data/raw/*
+!data/raw/.gitkeep
+
+.DS_Store
+.env
+.venv/
+__pycache__/
+
+# Generated from the PDFs: rebuild with orc.py
+data/pages/
+data/index/
